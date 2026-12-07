@@ -72,7 +72,7 @@ churnlens/
 ├── data/                  # Dataset CSVs
 ├── notebooks/
 │   ├── 01-eda.ipynb       # Exploratory analysis
-│   └── 02-ml-model.ipynb  # Feature engineering + modelling
+│   └── 02-model.ipynb  # Feature engineering + modelling
 ├── charts/                # EDA + feature importance charts
 ├── dashboard/
 │   └── app.py             # Streamlit predictor app
